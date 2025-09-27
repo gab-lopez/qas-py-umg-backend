@@ -1,0 +1,6 @@
+@qas_py_umg_backend_HostAddress = http://localhost:5041
+
+GET {{qas_py_umg_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
